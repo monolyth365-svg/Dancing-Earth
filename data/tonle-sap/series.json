@@ -295,6 +295,25 @@
    "optical": "2026-12-04_optical.jpg",
    "cloudPct": 11,
    "opticalLayer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor"
+  },
+  {
+   "date": "2026-12-16",
+   "granule": "NISAR_L2_PR_GCOV_038_083_A_008_2005_DHDH_M_20261216T223636_20261216T223711_P05036_N_F_J_001",
+   "mode": "DHDH",
+   "grid": "frequencyB 80 m",
+   "hh": "2026-12-16_hh.png",
+   "hv": "2026-12-16_hv.png",
+   "meanHH": -9.17,
+   "meanHV": -15.48,
+   "waterKm2": 1290.7,
+   "waterHiKm2": 1576.2,
+   "sceneShiftDb": null,
+   "lossKm2": 276.8,
+   "gainKm2": 131.6,
+   "change": "2026-12-16_change.png",
+   "optical": "2026-12-16_optical.jpg",
+   "cloudPct": 22,
+   "opticalLayer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor"
   }
  ],
  "extentKm": [

@@ -399,6 +399,33 @@
    "optical": "2026-12-04_optical.jpg",
    "cloudPct": 100,
    "opticalLayer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor"
+  },
+  {
+   "date": "2026-12-16",
+   "granule": "NISAR_L2_PR_GCOV_038_077_A_023_4005_DHDH_A_20261216T124542_20261216T124617_P05036_N_F_J_001",
+   "mode": "DHDH",
+   "grid": "frequencyB 80 m",
+   "hh": "2026-12-16_hh.png",
+   "hv": "2026-12-16_hv.png",
+   "meanHH": -11.97,
+   "meanHV": -19.56,
+   "waterKm2": 303.9,
+   "sceneShiftDb": -0.63,
+   "lossKm2": 1940.4,
+   "gainKm2": 18.2,
+   "lossInsideKm2": 783.0,
+   "outside": "2026-12-16_outside.png",
+   "lossOutsideKm2": 1157.4,
+   "outsideFocus": [
+    -116.8285,
+    42.6755
+   ],
+   "meanInsideDb": -1.0,
+   "meanOutsideDb": -0.33,
+   "change": "2026-12-16_change.png",
+   "optical": "2026-12-16_optical.jpg",
+   "cloudPct": 64,
+   "opticalLayer": "VIIRS_NOAA20_CorrectedReflectance_TrueColor"
   }
  ],
  "extentKm": [
